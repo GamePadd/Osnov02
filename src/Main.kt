@@ -66,4 +66,5 @@ fun main() {
         "*" -> println("$numA $oper $numB = "+(numA*numB).toString())
         "/" -> println("$numA $oper $numB = "+(numA/numB).toString())
     }
+    //Сделал первые 4 задачи
 }
